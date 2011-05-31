@@ -1,7 +1,6 @@
-
 ## Original source code
 
-- Rumpetroll (: 
+- Rumpetroll: 
 https://github.com/danielmahal/Rumpetroll
 
 - Node-chat: 
